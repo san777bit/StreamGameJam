@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-9cc4-772f-95ed-4c22c18e8a39",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797720461,
+    "started_at": 1795797720469,
+    "finished_at": 1795797746112,
+    "expires_at": 1796056946112,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-9cc4-772f-95ed-4c22c18e8a39_0.png?Expires=1796056946&Signature=nEtXkMjP5~VforGOi08ESmI1NtB4kB1zrKos~SlthVO-pvawWQnYWLE12dn9EYZv68NgjPfM27mAMPBlOflK3Q2DCmAdBgH75XISQPaJMMVu77fBZX6LPc0U0083lw0gwpB85j3eCcxbZqeOQDEz4ZNEawR-TdVEBuKN7uuANQCp38ZYO9FctCZ8O3DTBFtlC0ygu2hah7HvqQV3LBjFDj42fYUmI7-fYp4uD1HuUgK1X-IlvlIU3yM895schzvqSJWaTABbvXmBEV-5CSaKjD6js~nEl3hJWi1CiesYshv4eLqNcgnY0-EBCue2Ffafxo05eP39Uzk28Pvg7~RCKg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Sorting table on wooden trestles with a round wooden sieve, a tray of grey fossils and fossil shark teeth, and a brush. Single object, whole and unobstructed, centered, plain light grey background, soft even studio light. Stylized low-poly 3D game asset, flat colors, chunky simple shapes, no thin parts, worn and dusty, 1987 Soviet field expedition, no text, no logos."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_sieve_table\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:46:20.086Z"
+}

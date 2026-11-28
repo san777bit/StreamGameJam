@@ -1,0 +1,10 @@
+radio_crate 01a21de2-4bfc-7149-9818-adac893bb477
+ghost_shark 01a21de2-58d2-7197-a751-8b16cff131f3
+bags 01a21de2-6530-75f9-9c7c-4713452dd435
+tool_rack 01a21de2-72c9-7530-9b5a-50e940b34545
+theodolite 01a21de2-7fb6-7419-8fa6-718700036ad4
+wash 01a21de2-8db1-77bb-a6f6-b9e79c2b4681
+sieve_table 01a21de2-9cc4-772f-95ed-4c22c18e8a39
+kettle 01a21de2-aaa6-71a6-aa76-d1f3b1011527
+stool 01a21de2-b6dc-767a-98a4-bab6c63a15be
+uaz 01a21de2-c4fc-725d-bfe8-8468e876a99d

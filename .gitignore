@@ -1,0 +1,9 @@
+# Godot generated cache
+.godot/
+
+# Exported builds and local previews
+/build/
+/_previews/
+
+# Local editor settings
+/.claude/

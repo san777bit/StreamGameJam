@@ -1,0 +1,49 @@
+{
+  "resource": "image-to-3d",
+  "task": {
+    "id": "01a21de7-4844-76c1-82e2-f4d47cd66594",
+    "type": "image-to-3d",
+    "name": "",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795798026916,
+    "started_at": 1795798026930,
+    "finished_at": 1795798046037,
+    "expires_at": 1796057246037,
+    "task_error": null,
+    "model_urls": {
+      "glb": "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/tasks/01a21de7-4844-76c1-82e2-f4d47cd66594/output/model.glb?Expires=1796057246&Signature=N0ZGItalH2qOabGI1qJqk9xSZFjmJH99fBFJq6j~civ4ubBlh~fujqusb7GJJM6YlQi993bo8BVzs-0kZOHy~UdrpL8wIXYK~o9V5N26StRFj9EtrXdTKHxNvdNXHu-bn8mZVFrJl9CFvW3PYncmkzS8WzF4PoNupcSkg4U1wnqP9P8oakJOziNYhYiSPpGodSDlvlB1D3jLOqo1UjC4-dA4VvqcQCPkZcfFR47dOYB0uZnC0RCD7VX8-E6K5OtoyI-oalcJH3v~tJR1mDx099l8MiVmlsljvtwvTYG-ATE5~mGfvjqFUvZZFdVKGc-gaTdaWxkCyO2vMtAzhxF2lg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    },
+    "texture_urls": [
+      {
+        "base_color": "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/tasks/01a21de7-4844-76c1-82e2-f4d47cd66594/output/texture_0.png?Expires=1796057246&Signature=fxYRdQrOYkzDNdXWSQquIoe07YELB9nB~BXXD1eVm2EIQ4pXh6QYI~3YwB-m8NBPCwCyO7i4u3NG3REhrSjCTmY67ez5TT11fzIwLhFukYoRSTJF4s0ssBpk4vt~gBrjO8WA8~Wj4lqE1qPr3Kgg3E~9hsKNmNy6ozPu-TIm30iKRzm0mOih888XY2f6vs5HZrgM23iUppmEheVPG1wp085oDnkjDVB~KhpM7C-WRD8MDN4HYhF1bWQkCRCyL2BSgGdoRH~dl4CjjGTAPRc0hwZHHZc35vqKOGQ8loC867RmPteyFQKU0NSJ4Ts-ZxA0pBlkD~Ric58wxqH9ddzJmw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+      }
+    ],
+    "thumbnail_url": "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/tasks/01a21de7-4844-76c1-82e2-f4d47cd66594/output/preview.png?Expires=1796057246&Signature=DBIBmGEmdVQr8YDZ2o5yXQQN8uf6qAn1~vQrjHfgcWdAVO2pbp7iGlQjE8p6lp-CMXeJc3DCWS13tZpLEbZg04eTchqYDL3M1NH9pCKoH2dRjSIXxgQYdMmmEY7ulTwi8yJNtjUPbD4-q7fvrOurXPH3J3Wlx3cR3i~k6bHyTnxUtgePYfAX3sNViVTLuxPpX384bt0Iw4WumvmII3sOCSJTMndoEiVDfq9un5LHjqW7DHsaUQL-n2BVYmcDbCmVO588RCbF2aWIfjGQ-trzLTbLg8WzoNWXsSKIee9BHdMOdteYsdBsvh0PfV7G-IRWBf2NNZKkhhk8DDuZXOWVFQ__&Key-Pair-Id=K1VGYTHIYLM9UM",
+    "consumed_credits": 15,
+    "texture_prompt": "",
+    "texture_image_url": "",
+    "text_style_prompt": "",
+    "image_style_url": "",
+    "art_style": "",
+    "object_prompt": "",
+    "style_prompt": "",
+    "negative_prompt": "",
+    "model_url": "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/tasks/01a21de7-4844-76c1-82e2-f4d47cd66594/output/model.glb?Expires=1796057246&Signature=N0ZGItalH2qOabGI1qJqk9xSZFjmJH99fBFJq6j~civ4ubBlh~fujqusb7GJJM6YlQi993bo8BVzs-0kZOHy~UdrpL8wIXYK~o9V5N26StRFj9EtrXdTKHxNvdNXHu-bn8mZVFrJl9CFvW3PYncmkzS8WzF4PoNupcSkg4U1wnqP9P8oakJOziNYhYiSPpGodSDlvlB1D3jLOqo1UjC4-dA4VvqcQCPkZcfFR47dOYB0uZnC0RCD7VX8-E6K5OtoyI-oalcJH3v~tJR1mDx099l8MiVmlsljvtwvTYG-ATE5~mGfvjqFUvZZFdVKGc-gaTdaWxkCyO2vMtAzhxF2lg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\theodolite.glb"
+  ],
+  "skipped": [
+    {
+      "key": "thumbnail.primary",
+      "reason": "not_selected"
+    },
+    {
+      "key": "texture.0.base_color",
+      "reason": "embedded_textures"
+    }
+  ],
+  "downloaded_at": "2026-11-27T16:49:48.754Z"
+}

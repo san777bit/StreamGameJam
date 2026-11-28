@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-8db1-77bb-a6f6-b9e79c2b4681",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797716998,
+    "started_at": 1795797717010,
+    "finished_at": 1795797744288,
+    "expires_at": 1796056944288,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-8db1-77bb-a6f6-b9e79c2b4681_0.png?Expires=1796056944&Signature=pUkX1EQw9A-I83HOoJiqNx1QpfMxE~Jockc7QS7KWQpiU2uFDWdnurWfja1GVh8oBcMvP9Bbkme5koa5r8sEND8N7tUMuBKHVzqncomF91YMxZ659T3RPJ1NMF8PB2z8NiCNxjchs91UmxbB1jCAXne21C~CioRtEmw5lyuzDvXsi69fpdA4e~G-WH0STUzGvwbr4ZXeysiWDUdJVx4xUcYS6yWRthyKdASjIV12mkBsM8ZrlsC5GFsGAdkuhHC~WcyEZzWIboMd023vUc2Wicsku53rgZSMIvpj3sclqV4jBhpzv9C27GUQyFDu84p3vkdgRRzLr3r7jU3Qma1wAQ__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Blue painted steel water barrel next to a white enamel wash basin on a simple wooden stand. Single object, whole and unobstructed, centered, plain light grey background, soft even studio light. Stylized low-poly 3D game asset, flat colors, chunky simple shapes, no thin parts, worn and dusty, 1987 Soviet field expedition, no text, no logos."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_wash\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:46:14.974Z"
+}

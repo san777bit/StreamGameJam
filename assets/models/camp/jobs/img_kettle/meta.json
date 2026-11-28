@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-aaa6-71a6-aa76-d1f3b1011527",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797724089,
+    "started_at": 1795797724100,
+    "finished_at": 1795797749337,
+    "expires_at": 1796056949337,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-aaa6-71a6-aa76-d1f3b1011527_0.png?Expires=1796056949&Signature=NCAPs1GwwnE~68CfzDfV3GrwugAuvCPSxf1TrbyNZMrARUXpQ1EFKfNtOIap4b~IuBvXHR8RrjA43AH0-YIEC1O82jsPnBNaOwz3UJXKIRSXlJj6GILCDBiza65iUVtkeu06297Da6o1i7-LW6aLnJCOx7jk322oeeDEcAmKU35jGc2RDY3V812mz3dbymwUc-k9IVIXqGWYjN4gJ025naa5uUFtGX-N5Dfr4eJbT36r6vp7wK7yiUIuxMDu-JeWYApkEIL3mafY2wz8hWXQepwinrE1r9FrykmgvbXgzP86L-ce984OLZch8ADHA6pFZ0CvjUYhl51qMj8ZHPlcog__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Sooty black metal tea kettle hanging from a small iron tripod, with three white enamel mugs at its base. Single object, whole and unobstructed, centered, plain light grey background, soft even studio light. Stylized low-poly 3D game asset, flat colors, chunky simple shapes, no thin parts, worn and dusty, 1987 Soviet field expedition, no text, no logos."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_kettle\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:46:24.866Z"
+}

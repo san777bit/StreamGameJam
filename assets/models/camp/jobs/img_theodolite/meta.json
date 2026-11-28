@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-7fb6-7419-8fa6-718700036ad4",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797713055,
+    "started_at": 1795797713065,
+    "finished_at": 1795797737241,
+    "expires_at": 1796056937241,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-7fb6-7419-8fa6-718700036ad4_0.png?Expires=1796056937&Signature=mC8XFSWqCTWwoCkzynZ3ySapKgbD~XV8uk9A6AOxbovopfnT37M7lug-IU14CIXgsl2h6YsWZIF8TgR7Bo-btv47woMrf3gf9J-zW4sU~BVEqRgdMQEL6FQs5RjneN5s96NnvvQnGngTYzPwumqTMe1px4Cb6thVgtUTzPVvQnm1S1LNsPLWHt2p38RzzSz6h1xTAv82ulMJZLGtCvny8mvDvmSkqifakkbjbx-yvjnUhYGly4ZIW1bgm4I6P0M5derlFTWYy5eAW-~srBvjdE1he4bnz6pu1IYszNiEKeFiRfWKqtQndlZu7-sl7JZWfqWfpt6FlIffSWG1CE34Tg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Surveying theodolite instrument on a wooden tripod, yellow body. Tripod legs thick and chunky. Single object, whole and unobstructed, centered, plain light grey background, soft even studio light. Stylized low-poly 3D game asset, flat colors, chunky simple shapes, no thin parts, worn and dusty, 1987 Soviet field expedition, no text, no logos."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_theodolite\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:46:08.875Z"
+}

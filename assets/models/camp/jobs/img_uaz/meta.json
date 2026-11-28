@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-c4fc-725d-bfe8-8468e876a99d",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797730803,
+    "started_at": 1795797730816,
+    "finished_at": 1795797757739,
+    "expires_at": 1796056957739,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-c4fc-725d-bfe8-8468e876a99d_0.png?Expires=1796056957&Signature=lGc6qJSMesUMYlgMcyiqHoAs1oAuZHELBLdHrHG6SRzpv97d~FY5ZN3WYAGJlr~O-Kx3N0pI6cfML~JVIcaJgO9DPGDCPbv~1f~5JuaGFiJJKHzVyvNWDhJHY16OahrPGURYZU-TNwQG5p9nqc5DU7ULZoOQLfe56BllgXmVyY~OIHYfQ3WxWrBwCUt07TLU27J2lF7MvVEiy2uJ1rPyBUs7qh79uw3zftW17CHZnwOvJVy~-48gnHDQdOdihcB3LWRCL-kTLfGj-bVVCg33QASkA26hsYvtlj-c75CZEYzw8Hr1TYBFk3a9y69UENm9pxLIPSOiMWgXGB7QPbp7tg__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Boxy 1980s Soviet off-road 4x4 van, khaki green, round headlights, spare wheel on the back, dusty, no logos, side three-quarter view. Single object, whole and unobstructed, centered, plain light grey background, soft even studio light. Stylized low-poly 3D game asset, flat colors, chunky simple shapes, no thin parts, worn and dusty, 1987 Soviet field expedition, no text, no logos."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_uaz\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:46:35.405Z"
+}

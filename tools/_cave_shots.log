@@ -1,0 +1,38 @@
+Godot Engine v4.7.2.stable.steam.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 556.29 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3050 6GB Laptop GPU
+
+[cave] seed 715558812 stage 0 variant 0: 12 chambers, 14 tunnels, 5 teeth, 391 ms
+WARNING: Property agent_height is ceiled to cell_height voxel units and loses precision.
+   at: generator_bake_from_source_geometry_data (modules/navigation_3d/3d/nav_mesh_generator_3d.cpp:367)
+   GDScript backtrace (most recent call first):
+       [0] _build_nav (res://scripts/camp_life.gd:219)
+       [1] setup (res://scripts/camp_life.gd:119)
+       [2] _ready (res://scripts/main.gd:63)
+WARNING: Property agent_max_climb is floored to cell_height voxel units and loses precision.
+   at: generator_bake_from_source_geometry_data (modules/navigation_3d/3d/nav_mesh_generator_3d.cpp:370)
+   GDScript backtrace (most recent call first):
+       [0] _build_nav (res://scripts/camp_life.gd:219)
+       [1] setup (res://scripts/camp_life.gd:119)
+       [2] _ready (res://scripts/main.gd:63)
+WARNING: Property agent_radius is ceiled to cell_size voxel units and loses precision.
+   at: generator_bake_from_source_geometry_data (modules/navigation_3d/3d/nav_mesh_generator_3d.cpp:373)
+   GDScript backtrace (most recent call first):
+       [0] _build_nav (res://scripts/camp_life.gd:219)
+       [1] setup (res://scripts/camp_life.gd:119)
+       [2] _ready (res://scripts/main.gd:63)
+[camp] navmesh baked: 406 polygons, 83 ms
+[debug] cave start: friends 0, sanity 100 (F9 = one more friend gone, F10 = sanity -20)
+[shots] saved res://assets/screens/cave_entrance.png
+[shots] saved res://assets/screens/cave_exit.png
+[shots] saved res://assets/screens/cave_exit_dark.png
+[shots] saved res://assets/screens/cave_map.png
+[shots] saved res://assets/screens/cave_landmark_0.png
+[shots] saved res://assets/screens/cave_landmark_1.png
+[shots] saved res://assets/screens/cave_landmark_2.png
+[shots] saved res://assets/screens/cave_landmark_3.png
+[shots] saved res://assets/screens/cave_tunnel_sign.png
+[shots] saved res://assets/screens/cave_tooth.png
+[cave] seed 715558812 stage 1 variant 2: 13 chambers, 17 tunnels, 5 teeth, 436 ms
+[debug] cave start: friends 1, sanity 99 (F9 = one more friend gone, F10 = sanity -20)
+[shots] saved res://assets/screens/cave_stage1_entrance.png
+[shots] saved res://assets/screens/cave_map_stage1.png

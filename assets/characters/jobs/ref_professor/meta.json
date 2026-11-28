@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21d8c-7d0b-773e-a0cd-1fff4308d941",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795792076974,
+    "started_at": 1795792076992,
+    "finished_at": 1795792102214,
+    "expires_at": 1796051302214,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21d8c-7d0b-773e-a0cd-1fff4308d941_0.png?Expires=1796051302&Signature=klBhJhEAcNuZqJOtNfvEY51pFPCVsHeduf2-tJ0hfhCVb2McESbKW~nBQj4mZivbE6B4xh3eo55UER6Pl1fwUv3tyAiKPDNpSItpWPiNEmMXLrA1rTzJ28ea6s6CdVqcav-sS-KVnL4nr9YmR~VeswgSoate3qRMf-vno3vsX1qeKiZAP138nRfMB2ECpCRThwYPhsOLwVI~lBefx-82W9-bZiSwjS~zbe8mWZG7N1Z9gpGplJme-eau-XMqQljZrd4ST5VL96ctXVcAbKKGDueoy6IhuZFu3s9~uhAehi8oQkm4XtmrDp0w1R9zTTjvDcvwizS-I3P7u9WDKbf-3A__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Elderly Central Asian man, 61, paleontology professor, tall and thin, slightly stooped. Long wrinkled face, heavy brows, grey walrus mustache, no beard, round thin wire glasses, wild messy grey hair sticking out to the sides. Mustard-ochre long field coat with shoulder straps and big pockets, charcoal knit turtleneck, brown trousers, high brown leather boots. Stylized low-poly 3D game character, faceted flat-shaded shapes, flat earthy colors with subtle woodcut-print texture, simple chunky forms, no thin parts. Full body, A-pose, arms 45 degrees away from the body, legs slightly apart, standing straight, front view, whole body visible including feet. Plain light grey background, soft even studio light. 1987 Soviet paleontology expedition."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\characters\\jobs\\ref_professor\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T15:08:38.291Z"
+}

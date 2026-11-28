@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-b6dc-767a-98a4-bab6c63a15be",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797727179,
+    "started_at": 1795797727189,
+    "finished_at": 1795797751533,
+    "expires_at": 1796056951533,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-b6dc-767a-98a4-bab6c63a15be_0.png?Expires=1796056951&Signature=N~41eEKRRyc3xlxyQ0ASb7IgEvl7JSD6eavb99lWfpaFRv3d~8NazYNYWH1lFersp-A5XvqZ721ypnlNVoNhmy7TcnfqAjYCQ9vQGT-vLm-~FEugznZs2AqsSo6PWHExjAS~vTzzZdp9WtPmZ5m7L0IOBosvgvMdxEkHGB2cRDtYF4TN-2gS7QlkeWYcgk31NHqepX4eKRfcmhN3OCLKStkYDz6wCuZNYw8sceZHMywJr65UNx7NG5WFIwSFVkc04SkrjI0Kkx-y5RZy~GC8D63zjM-9OOiBvyII-G5hMB58N-OvZ~6wEEiw53kz8yPopM90W4bXticG37BGgmHrFA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Folding camp stool with wooden X legs and a khaki canvas seat. Single object, whole and unobstructed, centered, plain light grey background, soft even studio light. Stylized low-poly 3D game asset, flat colors, chunky simple shapes, no thin parts, worn and dusty, 1987 Soviet field expedition, no text, no logos."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_stool\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:46:30.172Z"
+}

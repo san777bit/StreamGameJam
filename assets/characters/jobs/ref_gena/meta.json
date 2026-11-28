@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21d8c-a092-7708-84a4-b76dee2c8846",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795792085925,
+    "started_at": 1795792085936,
+    "finished_at": 1795792107865,
+    "expires_at": 1796051307865,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21d8c-a092-7708-84a4-b76dee2c8846_0.png?Expires=1796051307&Signature=NJvk16KiNxIqDAT3l5B3gdtU9o-jHd9BGhex9l7gu7vMM~ebCGeEDs98flmGagn0co2y8CpRXaeXnWzv~EWNHupJAizL0Oa5xwm1JOLsRBh21eyRze3fD0unrudpv44jxO32xD8MB3YyQgXLZuvqR5IGLWXWFu~wvFIQ8Ycrlxvv8OKm7fUMTHNobikCeXK~wizUBTwqI3zJPiCsKxxlxturr9-qMtWY~6pwZn-hzyYMUCkzaGICF7C~0Y3-OaCdyfKxgiCAT8-4yyrgztYLSr66Vb4rRrRVLyqHsohHHfQTKcGNbANXFxm47W0bUbtFe78MnSnV~s~6pUt5USGfFA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Young Slavic man, 28, expedition radio operator, stocky with broad shoulders, square jaw, stubble, friendly grin, tousled spiky reddish-brown hair. Open slate-blue jacket over a blue and white striped telnyashka shirt, large brown headphones hanging around the neck, grey-green cargo trousers, boots. Stylized low-poly 3D game character, faceted flat-shaded shapes, flat earthy colors with subtle woodcut-print texture, simple chunky forms, no thin parts. Full body, A-pose, arms 45 degrees away from the body, legs slightly apart, standing straight, front view, whole body visible including feet. Plain light grey background, soft even studio light. 1987 Soviet paleontology expedition."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\characters\\jobs\\ref_gena\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T15:09:08.266Z"
+}

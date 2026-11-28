@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-58d2-7197-a751-8b16cff131f3",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797703079,
+    "started_at": 1795797703094,
+    "finished_at": 1795797731379,
+    "expires_at": 1796056931379,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-58d2-7197-a751-8b16cff131f3_0.png?Expires=1796056931&Signature=CtNwb7PtrvswntRPNsSMw4SfrJYnNg1~57-vEYeApyxUMnRlIk2SHjUef2V84SEBy6mnZKJxronAf6Ee4X8EDMDQXVlMw45pnTfgBi1GFDkFgVbaaCHJ3r3aFytLJ8uK-3TBW4i8eyKrU0215jTfVBy0m8s-tN5TuCC3kol81Wlw0qu14z102UFr8qwpQQbwHqI8WEOZ9M3lFCGfZRk0KUQnhgixF7bSm6cVbpXAnjIP3TYAWKjbAR4iuOjvTR5ONhQWIJbYEaVoU5hNy63dxRX-wllhaQ5de1x7P-qDpq6kHitsOZl7leCSsE8glhADyuDYi2Yk95sf4Gy2Zgih~w__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Ghost megalodon shark, side view, whole body, mouth open with jagged teeth, torn ragged fins, dark charcoal black skin fading to pale grey belly, glowing white eye, exposed bone ribs and broken spine bones sticking out through holes in its back and flanks, wisps of torn flesh. Stylized low-poly 3D game creature, chunky shapes, plain light grey background, soft studio light."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_ghost_shark\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:45:52.539Z"
+}

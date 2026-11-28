@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-72c9-7530-9b5a-50e940b34545",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797709788,
+    "started_at": 1795797709798,
+    "finished_at": 1795797735909,
+    "expires_at": 1796056935909,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-72c9-7530-9b5a-50e940b34545_0.png?Expires=1796056935&Signature=cQQ9ySaW72RDp6ICiR~lwMEeW9E6o41ZwCn3XPAWTI8kSWbMmHxHGTJpfWd4jWvq30~lFUAH5S4Vu8GQGDStfHkGw3rxHDl2K4I-H75SZ4SNvNZo-ZDkUtRwAXC6PUDX1YODmqqpEcjE984BuI~uOOlH~38uxlLnvgjAM4yaB~Oe0kXHL5F1mbfVwdNo3d9AMBTBiorROLlqYl4rFyt2aX5nAUtidsmHZWZmRLlBnT82rOcRRmKyQzppjAfB2N9AW4TEJ6YJ78Qf12xsCL-dNJmkUfbjTK1JjYLrosQXcRud-4eBA4G8oTd0BbG9C9ZQxB~Ap6oERs5yKrwITFB0iA__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Wooden rack holding two pickaxes and three shovels. Single object, whole and unobstructed, centered, plain light grey background, soft even studio light. Stylized low-poly 3D game asset, flat colors, chunky simple shapes, no thin parts, worn and dusty, 1987 Soviet field expedition, no text, no logos."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_tool_rack\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:46:03.721Z"
+}

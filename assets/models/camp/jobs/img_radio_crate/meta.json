@@ -1,0 +1,25 @@
+{
+  "resource": "text-to-image",
+  "task": {
+    "id": "01a21de2-4bfc-7149-9818-adac893bb477",
+    "type": "text-to-image",
+    "status": "SUCCEEDED",
+    "progress": 100,
+    "preceding_tasks": 0,
+    "created_at": 1795797699821,
+    "started_at": 1795797699833,
+    "finished_at": 1795797727670,
+    "expires_at": 1796056927670,
+    "image_urls": [
+      "https://assets.meshy.ai/cc33e09b-fbca-4202-b929-412b9a53045c/uploads/image_01a21de2-4bfc-7149-9818-adac893bb477_0.png?Expires=1796056927&Signature=DHhfve8-mj28hCi3yMoByKzqf-tXWZG0SdjjA9sGn5fP-n7u0G6GbU~ggDJI6rhzZJUKgFnzBd6RP1BY2ZCMdceAqbZuuBDVK~6I~CeBVLSceYf0NC4wfXqq-rBVeNXgXezA1VLVah5bg9rEh89vZZjExG7gStGZ-Y2UmseySWM5ieIiM7aeH-iDIgo27~uZD8ryxMC~VQqNpUyoIo4yMpvmWYru3G9h6feTiIwKlVhxGh~iKQbgqk3PFaTo093LiBf6oblmgDLOHuS8iCFvs8897raFDJBVxpr~8t~pbCqcQ50ez0YO8XbeMtpPnFutvvVjvaZjIfdOtMdbgDPzUw__&Key-Pair-Id=K1VGYTHIYLM9UM"
+    ],
+    "consumed_credits": 9,
+    "ai_model": "gpt-image-2-5-flare",
+    "prompt": "Military khaki portable field radio box with dials and a handset, sitting on top of a wooden ammo crate. Single object, whole and unobstructed, centered, plain light grey background, soft even studio light. Stylized low-poly 3D game asset, flat colors, chunky simple shapes, no thin parts, worn and dusty, 1987 Soviet field expedition, no text, no logos."
+  },
+  "saved_files": [
+    "C:\\Users\\pgrga\\OneDrive\\Документы\\StreamGameJam\\assets\\models\\camp\\jobs\\img_radio_crate\\image_0.png"
+  ],
+  "skipped": [],
+  "downloaded_at": "2026-11-27T16:45:47.847Z"
+}
